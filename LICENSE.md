@@ -1,4 +1,4 @@
-
+Enhance your StrongVPN experience with StrongVPN high-speed Plugin: kill-switch & DNS-leak-protection, the #1 plugin. Includes kill-switch and DNS-leak-protection for a safer and
 
 
 
